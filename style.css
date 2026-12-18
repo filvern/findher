@@ -50,7 +50,6 @@ body.tweetsbody {
     top: 0px;
 	left: 0px;
     will-change: transform, filter;
-    image-rendering: pixelated;
 }
 .spacebg {
     transform: scale(3);
@@ -160,6 +159,11 @@ h3 {
 }
 .toptree {
     margin-top: 40px;
+	
+}
+.pixelate, .toptree, .oneshot, .spacebg, .spacebg2, .spacebg3 {
+	image-rendering: crisp-edges;
+	image-rendering: pixelated;
 }
 .flammariondiv {
     margin-top: 300px;
